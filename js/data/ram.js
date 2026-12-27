@@ -1,87 +1,87 @@
 /* ============ Оперативная память — 12 комплектов ============ */
 PARTS.push(
   {
-    id: "ram-fury-d4-8", cat: "ram", name: "Kingston FURY Beast DDR4 2×8 ГБ 3200", price: 3990, power: 8, ramType: "DDR4", color: "black",
+    id: "ram-fury-d4-8", cat: "ram", name: "Kingston FURY Beast DDR4 2×8 ГБ 3200", price: 16000, power: 8, ramType: "DDR4", color: "black",
     desc: "Самый доступный комплект DDR4 на 16 ГБ для бюджетных сборок на AM4 и LGA1700.",
     chips: ["DDR4", "16 ГБ", "3200 МГц", "CL16"],
     specs: { "Тип памяти": "DDR4", "Объём комплекта": "2×8 ГБ (16 ГБ)", "Частота": "3200 МГц", "Тайминги": "CL16", "Профиль разгона": "XMP 2.0", "Подсветка": "нет" },
     tip: "Для современных игр 16 ГБ — минимум. Если бюджет позволяет, бери комплект на 32 ГБ."
   },
   {
-    id: "ram-lpx-d4", cat: "ram", name: "Corsair Vengeance LPX DDR4 2×16 ГБ 3600", price: 6490, power: 8, ramType: "DDR4", color: "black",
-    desc: "Проверенная временем низкопрофильная память DDR4 для платформ AM4 и LGA1700.",
+    id: "ram-ripjaws-d4", cat: "ram", name: "G.Skill Ripjaws V DDR4 2×16 ГБ 3600", price: 30800, power: 8, ramType: "DDR4", color: "black",
+    desc: "Классическая низкопрофильная память DDR4 от G.Skill для платформ AM4 и LGA1700.",
     chips: ["DDR4", "32 ГБ", "3600 МГц", "CL18"],
     specs: { "Тип памяти": "DDR4", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "3600 МГц", "Тайминги": "CL18", "Профиль разгона": "XMP 2.0", "Подсветка": "нет" },
-    tip: "DDR4 несовместима с платами под DDR5. Подойдёт к платам на B550 или B760 D4."
+    tip: "DDR4 несовместима с платами под DDR5. Подойдёт к платам на B550, A520 или B760 D4."
   },
   {
-    id: "ram-lpx-d4-w", cat: "ram", name: "Corsair Vengeance LPX White DDR4 2×16 ГБ 3600", price: 7290, power: 8, ramType: "DDR4", color: "white",
-    desc: "Белая версия культовой Vengeance LPX — аккуратно дополнит светлую сборку на DDR4.",
+    id: "ram-ripjaws-d4-w", cat: "ram", name: "G.Skill Ripjaws V White DDR4 2×16 ГБ 3600", price: 32000, power: 8, ramType: "DDR4", color: "white",
+    desc: "Белая версия Ripjaws V — аккуратно дополнит светлую сборку на DDR4.",
     chips: ["DDR4", "32 ГБ", "3600 МГц", "CL18"],
     specs: { "Тип памяти": "DDR4", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "3600 МГц", "Тайминги": "CL18", "Профиль разгона": "XMP 2.0", "Подсветка": "нет" },
     tip: "Низкий профиль не мешает установке крупных воздушных кулеров вроде AK620."
   },
   {
-    id: "ram-vengeance-5600", cat: "ram", name: "Corsair Vengeance DDR5 2×16 ГБ 5600", price: 7490, power: 10, ramType: "DDR5", color: "black",
-    desc: "Базовый комплект DDR5 на 32 ГБ — надёжный старт для платформ AM5 и LGA1700/1851.",
-    chips: ["DDR5", "32 ГБ", "5600 МГц", "CL36"],
-    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "5600 МГц", "Тайминги": "CL36", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "нет" },
-    tip: "Оптимальный вариант «поставить и забыть»: включает профиль XMP/EXPO в один клик в BIOS."
+    id: "ram-vengeance-d5", cat: "ram", name: "Corsair Vengeance DDR5 2×16 ГБ 6000", price: 60700, power: 10, ramType: "DDR5", color: "black",
+    desc: "Базовый комплект DDR5 на 32 ГБ с частотой 6000 МГц — надёжный старт для платформ AM5 и LGA1700/1851.",
+    chips: ["DDR5", "32 ГБ", "6000 МГц", "CL38"],
+    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL38", "Профиль разгона": "XMP 3.0", "Подсветка": "нет" },
+    tip: "Оптимальный вариант «поставить и забыть»: включи профиль XMP в BIOS — и память заработает на 6000 МГц."
   },
   {
-    id: "ram-fury-d5", cat: "ram", name: "Kingston FURY Beast DDR5 2×16 ГБ 6000", price: 8990, power: 10, ramType: "DDR5", color: "black",
+    id: "ram-fury-d5", cat: "ram", name: "Kingston FURY Beast DDR5 2×16 ГБ 6000", price: 73700, power: 10, ramType: "DDR5", color: "black",
     desc: "Комплект DDR5 6000 МГц — оптимальная частота для процессоров Ryzen 7000/9000 и Intel.",
     chips: ["DDR5", "32 ГБ", "6000 МГц", "CL36"],
     specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL36", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "нет" },
     tip: "Ставь модули во 2-й и 4-й слоты материнской платы и включай профиль EXPO/XMP в BIOS."
   },
   {
-    id: "ram-lancer-w", cat: "ram", name: "ADATA XPG Lancer Blade White DDR5 2×16 ГБ 6000", price: 9490, power: 10, ramType: "DDR5", color: "white",
+    id: "ram-lancer-w", cat: "ram", name: "ADATA XPG Lancer Blade White DDR5 2×16 ГБ 6000", price: 79800, power: 10, ramType: "DDR5", color: "white",
     desc: "Низкопрофильная белая DDR5 с низкими таймингами CL30 для энтузиастов.",
     chips: ["DDR5", "32 ГБ", "6000 МГц", "CL30"],
     specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL30", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "нет" },
     tip: "CL30 при 6000 МГц даёт чуть больше кадров в играх, чем комплекты с CL36."
   },
   {
-    id: "ram-vengeance-rgb-w", cat: "ram", name: "Corsair Vengeance RGB White DDR5 2×16 ГБ 6000", price: 9990, power: 10, ramType: "DDR5", color: "white",
+    id: "ram-vengeance-rgb-w", cat: "ram", name: "Corsair Vengeance RGB White DDR5 2×16 ГБ 6000", price: 85000, power: 10, ramType: "DDR5", color: "white",
     desc: "Белая DDR5 с яркой RGB-подсветкой и частотой 6000 МГц.",
-    chips: ["DDR5", "32 ГБ", "6000 МГц", "RGB"],
-    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL36", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "RGB" },
+    chips: ["DDR5", "32 ГБ", "6000 МГц", "CL30"],
+    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL30", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "RGB" },
     tip: "Подсветку можно синхронизировать с вентиляторами корпуса через iCUE или ПО материнской платы."
   },
   {
-    id: "ram-fury-rgb-w", cat: "ram", name: "Kingston FURY Beast RGB White DDR5 2×16 ГБ 6000", price: 10490, power: 10, ramType: "DDR5", color: "white",
+    id: "ram-fury-rgb-w", cat: "ram", name: "Kingston FURY Beast RGB White DDR5 2×16 ГБ 6000", price: 88000, power: 10, ramType: "DDR5", color: "white",
     desc: "Белая RGB-версия FURY Beast с мягкой подсветкой и профилем EXPO/XMP.",
     chips: ["DDR5", "32 ГБ", "6000 МГц", "RGB"],
     specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL36", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "RGB" },
     tip: "Отличная пара для белой сборки с прозрачной боковой стенкой."
   },
   {
-    id: "ram-crucial-pro", cat: "ram", name: "Crucial Pro DDR5 2×24 ГБ 5600", price: 11990, power: 10, ramType: "DDR5", color: "black",
-    desc: "Нестандартный комплект на 48 ГБ: больше, чем 32 ГБ, но дешевле 64 ГБ.",
-    chips: ["DDR5", "48 ГБ", "5600 МГц", "CL48"],
-    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×24 ГБ (48 ГБ)", "Частота": "5600 МГц", "Тайминги": "CL48", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "нет" },
-    tip: "Хороший компромисс для монтажа и множества открытых вкладок без переплаты за 64 ГБ."
+    id: "ram-trident-w", cat: "ram", name: "G.Skill Trident Z5 Neo RGB White DDR5 2×16 ГБ 6000", price: 92700, power: 10, ramType: "DDR5", color: "white",
+    desc: "Белая версия Trident Z5 Neo RGB: 32 ГБ быстрой памяти с таймингами CL30 и эффектной подсветкой.",
+    chips: ["DDR5", "32 ГБ", "6000 МГц", "CL30"],
+    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×16 ГБ (32 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL30", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "RGB" },
+    tip: "Идеальна для белых сборок на Ryzen 7000/9000 или Intel. Проверь высоту модулей — 44 мм."
   },
   {
-    id: "ram-tcreate", cat: "ram", name: "TeamGroup T-CREATE EXPERT DDR5 2×32 ГБ 6000", price: 17990, power: 10, ramType: "DDR5", color: "black",
-    desc: "Строгий чёрный комплект на 64 ГБ с таймингами CL30 для работы и игр.",
+    id: "ram-trident", cat: "ram", name: "G.Skill Trident Z5 Neo RGB DDR5 2×32 ГБ 6000", price: 181300, power: 10, ramType: "DDR5", color: "black",
+    desc: "Быстрый и красивый комплект на 64 ГБ с профилем AMD EXPO и RGB-подсветкой.",
     chips: ["DDR5", "64 ГБ", "6000 МГц", "CL30"],
-    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×32 ГБ (64 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL30", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "нет" },
+    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×32 ГБ (64 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL30", "Профиль разгона": "AMD EXPO", "Подсветка": "RGB" },
+    tip: "Для стабильной работы включай EXPO в BIOS: 6000 МГц — оптимальная частота для Ryzen 7000/9000."
+  },
+  {
+    id: "ram-viper-64", cat: "ram", name: "Patriot Viper Elite 5 Ultra DDR5 2×32 ГБ 6000", price: 190800, power: 10, ramType: "DDR5", color: "black",
+    desc: "Строгий чёрный комплект на 64 ГБ с низкими таймингами CL28 для работы и игр.",
+    chips: ["DDR5", "64 ГБ", "6000 МГц", "CL28"],
+    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×32 ГБ (64 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL28", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "нет" },
     tip: "64 ГБ пригодятся в 4K-монтаже, 3D-моделировании и при работе с нейросетями."
   },
   {
-    id: "ram-trident", cat: "ram", name: "G.Skill Trident Z5 RGB DDR5 2×32 ГБ 6400", price: 19990, power: 10, ramType: "DDR5", color: "black",
-    desc: "Быстрый и красивый комплект на 64 ГБ для энтузиастов с RGB-подсветкой.",
-    chips: ["DDR5", "64 ГБ", "6400 МГц", "CL32"],
-    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×32 ГБ (64 ГБ)", "Частота": "6400 МГц", "Тайминги": "CL32", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "RGB" },
-    tip: "Для стабильной работы на 6400 МГц может потребоваться обновление BIOS материнской платы."
-  },
-  {
-    id: "ram-trident-w", cat: "ram", name: "G.Skill Trident Z5 RGB White DDR5 2×32 ГБ 6400", price: 20990, power: 10, ramType: "DDR5", color: "white",
-    desc: "Белая версия Trident Z5 RGB: 64 ГБ быстрой памяти и эффектная подсветка.",
-    chips: ["DDR5", "64 ГБ", "6400 МГц", "CL32"],
-    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×32 ГБ (64 ГБ)", "Частота": "6400 МГц", "Тайминги": "CL32", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "RGB" },
-    tip: "Идеальна для белых сборок на Ryzen 9000 или Core Ultra. Проверь высоту модулей — 42 мм."
+    id: "ram-lancer-64-w", cat: "ram", name: "ADATA XPG Lancer RGB White DDR5 2×32 ГБ 6000", price: 206200, power: 10, ramType: "DDR5", color: "white",
+    desc: "Белая RGB-версия Lancer: 64 ГБ быстрой памяти и эффектная подсветка.",
+    chips: ["DDR5", "64 ГБ", "6000 МГц", "CL30"],
+    specs: { "Тип памяти": "DDR5", "Объём комплекта": "2×32 ГБ (64 ГБ)", "Частота": "6000 МГц", "Тайминги": "CL30", "Профиль разгона": "XMP 3.0 / EXPO", "Подсветка": "RGB" },
+    tip: "Идеальна для белых сборок на Ryzen 9000 или Core Ultra. Проверь высоту модулей — 44 мм."
   }
 );
